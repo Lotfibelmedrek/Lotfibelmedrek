@@ -29,7 +29,7 @@ Plateforme d'intelligence documentaire : OCR (PyMuPDF + RapidOCR), LLM et RAG hy
 [![Démo](https://img.shields.io/badge/▶_Démo-en_ligne-0ea5e9?style=for-the-badge)](https://docuflow-aiproject.vercel.app)
 [![Code source](https://img.shields.io/badge/Code-source-181717?style=for-the-badge&logo=github)](https://github.com/Lotfibelmedrek/docuflow-ai)
 
-#### [Segmentation d'IRM cérébrales — U-Net BraTS 2020](https://github.com/Lotfibelmedrek/brain-tumor-segmentation-unet) · `PyTorch · U-Net · FastAPI`
+#### [Segmentation d'IRM cérébrales — U-Net BraTS 2020](https://github.com/Lotfibelmedrek/brain-tumor-segmentation-unet) · `TensorFlow/Keras · U-Net · FastAPI`
 U-Net 2D entraîné sur BraTS 2020 (2× Tesla T4 Kaggle) : **Dice 0,8176 · IoU 0,7187**, 1 968 691 paramètres, interface FastAPI et tests pytest.
 
 [![Code source](https://img.shields.io/badge/Code-source-181717?style=for-the-badge&logo=github)](https://github.com/Lotfibelmedrek/brain-tumor-segmentation-unet)
