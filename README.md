@@ -64,6 +64,7 @@ U-Net 2D entraîné sur BraTS 2020 (2× Tesla T4 Kaggle) : **Dice 0,8176 · IoU 
 
 ### 🎓 Parcours
 
+- **Développeur Web stagiaire** — Dotrea Digital Agency, Alger (août–sept. 2026) : développement d'un dashboard analytique pour suivre le chiffre d'affaires et les performances de l'entreprise
 - **Ingénieur d'État en Data Science & IA** — ESTIN Béjaïa (2021–2026), double cursus Master 2 IA & Sciences des Données ; mémoire U-Net BraTS 2020 soutenu en juin 2026 (17/20)
 - **Vice-président** — School of AI Béjaïa (2024–2025)
 - **Freelance Data Science & Web** depuis 2023
